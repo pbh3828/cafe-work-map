@@ -63,9 +63,11 @@ function openCafe(cafe) {
   const features = [
     ['⚡', '콘센트', cafe.has_outlet],
     ['▦', '4인석', cafe.four_seat_available],
-    ['☕', '장시간 작업', cafe.comfortable_stay]
+    ['☕', '장시간 작업', cafe.comfortable_stay],
+    ['📶', '와이파이', cafe.wifi],
+    ['🚻', `화장실 ${cafe.restroom || '미확인'}`, cafe.restroom === '내부']
   ];
-  $('#featureGrid').innerHTML = features.map(([icon, label, on]) => `<div class="feature ${on ? 'on' : ''}"><i>${icon}</i><span>${label} ${on ? '좋음' : '보통'}</span></div>`).join('');
+  $('#featureGrid').innerHTML = features.map(([icon, label, on], index) => `<div class="feature ${on ? 'on' : ''}"><i>${icon}</i><span>${index === 4 ? label : `${label} ${on ? '있음' : '없음'}`}</span></div>`).join('');
   const sheet = $('#bottomSheet');
   sheet.classList.add('open');
   sheet.setAttribute('aria-hidden', 'false');

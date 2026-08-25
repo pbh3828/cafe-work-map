@@ -113,6 +113,7 @@ def convert(input_path, output_path):
             "comfortable_stay": yes(survey.get("장시간작업적합")),
             "vibe_score": number(survey.get("눈치지수_1~5"), 0) or 0,
             "wifi": yes(survey.get("와이파이")),
+            "restroom": text(survey.get("화장실")) or "미확인",
             "opening_hours": text(base.get("영업시간")),
             "closed_day": text(base.get("휴무일")),
             "description": description,
