@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="노트북 작업과 공부하기 좋은 카페를 지도에서 찾아보세요.">
+  <title>카공맵 — 작업하기 좋은 카페</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <div id="map" aria-label="카페 지도"></div>
+
+    <header class="top-bar">
+      <div class="brand-row">
+        <a class="brand" href="#" aria-label="카공맵 홈"><span class="brand-mark">ㅋ</span><span>카공맵</span></a>
+        <button class="location-button" id="locationButton" type="button" aria-label="현재 위치로 이동">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0-13v8m-4-4h8"/></svg>
+          내 위치
+        </button>
+      </div>
+      <div class="filter-scroll" id="filterChips" role="group" aria-label="카페 필터">
+        <button class="chip active" type="button" data-filter="all" aria-pressed="true">전체</button>
+        <button class="chip" type="button" data-filter="has_outlet" aria-pressed="false"><span>⚡</span> 콘센트 많음</button>
+        <button class="chip" type="button" data-filter="four_seat_available" aria-pressed="false"><span>♙</span> 4인석 여유</button>
+        <button class="chip" type="button" data-filter="comfortable_stay" aria-pressed="false"><span>☕</span> 눈치 안 보임</button>
+      </div>
+    </header>
+
+    <div class="result-count" id="resultCount" aria-live="polite">카페 불러오는 중</div>
+
+    <section class="bottom-sheet" id="bottomSheet" aria-hidden="true" aria-label="카페 상세 정보">
+      <div class="sheet-handle"></div>
+      <button class="close-button" id="closeSheet" type="button" aria-label="상세 정보 닫기">×</button>
+      <div class="sheet-content">
+        <div class="cafe-heading">
+          <div>
+            <p class="category">WORK FRIENDLY CAFE</p>
+            <h1 id="cafeName"></h1>
+            <p class="address" id="cafeAddress"></p>
+          </div>
+          <div class="score-card"><strong id="scoreNumber"></strong><span>/ 5</span></div>
+        </div>
+        <div class="vibe-row"><span>눈치 지수</span><div class="stars" id="vibeStars" aria-label="눈치 지수"></div><b id="vibeText"></b></div>
+        <div class="feature-grid" id="featureGrid"></div>
+        <div class="tip-box"><span>자리 TIP</span><p id="cafeDescription"></p></div>
+      </div>
+    </section>
+
+    <div class="api-notice" id="apiNotice" hidden>
+      <b>카카오맵 API 키가 필요해요</b>
+      <p><code>index.html</code>의 <code>YOUR_KAKAO_API_KEY</code>를 JavaScript 키로 교체해 주세요.</p>
+    </div>
+  </main>
+
+  <script src="//dapi.kakao.com/v2/maps/sdk.js?appkey=28f6404e70076a068c9d4268b25a8064&autoload=false"></script>
+  <script src="app.js"></script>
+</body>
+</html>

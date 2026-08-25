@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "페이지 앤 커피",
+    "address": "서울 서대문구 거북골로 34",
+    "lat": 37.5801,
+    "lng": 126.9228,
+    "has_outlet": true,
+    "four_seat_available": true,
+    "comfortable_stay": true,
+    "vibe_score": 4.7,
+    "description": "2층 창가 자리에 콘센트가 넉넉하고, 오후에도 비교적 조용해요."
+  },
+  {
+    "id": 2,
+    "name": "브릭하우스 명지",
+    "address": "서울 서대문구 명지대길 18",
+    "lat": 37.5821,
+    "lng": 126.9245,
+    "has_outlet": true,
+    "four_seat_available": false,
+    "comfortable_stay": true,
+    "vibe_score": 4.3,
+    "description": "벽면 2인석마다 콘센트가 있어 혼자 노트북 작업하기 좋아요."
+  },
+  {
+    "id": 3,
+    "name": "모먼트 스터디카페",
+    "address": "서울 서대문구 증가로 112",
+    "lat": 37.5784,
+    "lng": 126.9197,
+    "has_outlet": true,
+    "four_seat_available": true,
+    "comfortable_stay": true,
+    "vibe_score": 4.9,
+    "description": "긴 테이블과 4인석이 넉넉합니다. 장시간 머물러도 부담 없는 분위기예요."
+  },
+  {
+    "id": 4,
+    "name": "연희 느린커피",
+    "address": "서울 서대문구 연희로 142",
+    "lat": 37.5739,
+    "lng": 126.9276,
+    "has_outlet": false,
+    "four_seat_available": true,
+    "comfortable_stay": true,
+    "vibe_score": 4.1,
+    "description": "테이블 간격이 넓고 대화 소음이 적지만 콘센트 좌석은 많지 않아요."
+  },
+  {
+    "id": 5,
+    "name": "신촌 워크룸",
+    "address": "서울 서대문구 연세로 22",
+    "lat": 37.5578,
+    "lng": 126.9365,
+    "has_outlet": true,
+    "four_seat_available": false,
+    "comfortable_stay": false,
+    "vibe_score": 3.6,
+    "description": "창가 바 좌석에 콘센트가 있습니다. 점심 이후에는 다소 붐빌 수 있어요."
+  }
+]
